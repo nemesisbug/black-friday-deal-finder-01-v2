@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEALDROP — Black Friday + Cyber Monday 2026, prices checked by hand</title>
+<meta name="description" content="33 real Black Friday and Cyber Monday deals, each price checked on 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday &middot; Cyber Monday &middot; 2026</p>
+  <h1>DEALDROP</h1>
+  <p class="tagline">The deals that are actually deals. Every price on this page was read at its store on <strong>28 Nov 2026</strong> — and every deal carries an honest verdict, including the ones that are not worth it.</p>
+  <div class="stats" id="stats">
+    <div class="stat"><span class="stat-num" id="stat-count">&ndash;</span><span class="stat-label">verified deals</span></div>
+    <div class="stat"><span class="stat-num" id="stat-newlows">&ndash;</span><span class="stat-label">new all-time lows</span></div>
+    <div class="stat"><span class="stat-num" id="stat-avg">&ndash;</span><span class="stat-label">average discount</span></div>
+    <div class="stat"><span class="stat-num" id="stat-biggest">&ndash;</span><span class="stat-label">biggest saving</span></div>
+  </div>
+  <p class="countdown" id="countdown">Cyber Monday ends Mon, 30 Nov 2026.</p>
+</header>
+
+<main>
+  <section class="toolbar" aria-label="Find a deal">
+    <input id="search" type="search" placeholder="Search a product, brand or store&hellip;" autocomplete="off">
+    <select id="category" aria-label="Category">
+      <option value="">All categories</option>
+    </select>
+    <select id="store" aria-label="Store">
+      <option value="">All stores</option>
+    </select>
+    <select id="discount" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="verdict" aria-label="Verdict">
+      <option value="">Any verdict</option>
+      <option value="new-low">New lows only</option>
+      <option value="strong">Strong or better</option>
+      <option value="good">Good or better</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="saving">Biggest $ saving</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+  </section>
+
+  <p class="result-line" id="result-line"></p>
+  <nav class="quicklinks" aria-label="Quick views">
+    <a href="?verdict=new-low">New all-time lows</a>
+    <a href="?min=50">50% off or more</a>
+    <a href="?cat=TVs">TVs</a>
+    <a href="?sort=saving">Biggest $ savings</a>
+    <a href="?store=Amazon">Amazon only</a>
+    <a href="?">Show everything</a>
+  </nav>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No deals match that search. Try clearing a filter.</p>
+
+  <section class="method">
+    <h2>How every price was checked</h2>
+    <p>Each deal was found and its price read on <strong>28 Nov 2026</strong>, either on the store's own product page or in a deals roundup that names the store — the source is printed on every card. The verdict is our own read: <span class="chip chip-new-low">NEW LOW</span> means the lowest price we could find on record, <span class="chip chip-strong">STRONG</span> a deep cut on a good product, <span class="chip chip-good">GOOD</span> a real cut that is not a record, and <span class="chip chip-routine">ROUTINE</span> a small cut or a price that is often this low. Prices move fast in a sale — always check the store page before you buy.</p>
+    <h2>Same product, two stores? Compare first</h2>
+    <p>Two deals here are worth a second look: the MacBook Air 13&quot; (M5) is $1,049 at Best Buy but $999 at Amazon, and the Kindle Paperwhite is $129.99 at Amazon, Best Buy and Target alike — the store does not change the price, so pick the one with the fastest delivery to you.</p>
+  </section>
+</main>
+
+<footer>
+  <p>DEALDROP &middot; Black Friday + Cyber Monday 2026 &middot; All 33 prices checked 28 Nov 2026. Store links open the store; DEALDROP takes no cut and shows no ads.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
